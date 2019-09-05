@@ -46,4 +46,6 @@
 * Firebase      
 [Flutter アプリに Firebase を追加する](https://firebase.google.com/docs/flutter/setup?hl=ja)     
 [はじめてみようfirebase](https://www.topgate.co.jp/firebase01-what-is-firebase)   
-[[Flutter] Firestore を導入する方法のまとめ (Android)](https://webbibouroku.com/Blog/Article/flutter-firestore)
+[[Flutter] Firestore を導入する方法のまとめ (Android)](https://webbibouroku.com/Blog/Article/flutter-firestore)    
+[FlutterでCloud Firestoreとやりとりするチートシート](https://www.shogogeek.com/entry/2018/09/19/190000)  
+
