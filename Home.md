@@ -53,4 +53,5 @@
 [Python(Flask)で簡単なWebAPIを実装する](https://qiita.com/tomson784/items/406281bef7a5b2eb3cd8)   
 [Python(Flask) でサクッと 機械学習 API を作る](https://qiita.com/fam_taro/items/1464c42324f15d7b8223)    
 [[Python]Word2Vecの使い方](https://qiita.com/kenta1984/items/93b64768494f971edf86)    
-[Python で word2vec を使ってみる](http://mayo.hatenablog.com/entry/2014/07/11/111432)      
+[Python で word2vec を使ってみる](http://mayo.hatenablog.com/entry/2014/07/11/111432)     
+[15分でできる日本語Word2Vec](https://qiita.com/makaishi2/items/63b7986f6da93dc55edd)     
