@@ -13,7 +13,8 @@
 [flutter studio](https://flutterstudio.app)  
 [Flutterの動的ページを作る基礎的なお話](https://qiita.com/tasogarei/items/422faa4d33ad975377b9)         
 [Gridviewを柔軟にしたい](https://qiita.com/kotazuck/items/447c920ef9dbd438b940)        
-[Widget一覧](https://qiita.com/coka__01/items/dedb569f6357f1b503fd)
+[Widget一覧](https://qiita.com/coka__01/items/dedb569f6357f1b503fd)   
+[flutter/キーボードでTextFieldを隠さない](https://www.didierboelens.com/2018/04/hint-4-ensure-a-textfield-or-textformfield-is-visible-in-the-viewport-when-has-the-focus/)
 
 * Dart言語   
 [https://qiita.com/ycrack/items/03887b872378c06e3afe](https://qiita.com/ycrack/items/03887b872378c06e3afe)   
